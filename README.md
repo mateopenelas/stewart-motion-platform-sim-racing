@@ -8,7 +8,7 @@ Motion cueing software for a DIY 6-DOF Gough–Stewart motion platform, driven b
   <sub>Left: Assetto Corsa (Lotus Exos 125 at Spa, La Source to Raidillon). Right: platform pose computed in real time by the washout algorithm.</sub>
 </p>
 
-> **Status:** the software runs on live Assetto Corsa telemetry and drives a 3D visualization of the platform. No hardware has been assembled yet: the parts for the first linear actuator have been purchased. Inverse kinematics (platform pose → leg lengths) is not implemented yet.
+> **Status:** the software runs on live Assetto Corsa telemetry and drives a 3D visualization of the platform. The parts for the first linear actuator have arrived, and its servo (80ST-M02430 with an AASD-15A drive) has been wired and run on the bench in jog mode. The actuator itself is not assembled yet. Inverse kinematics (platform pose → leg lengths) is not implemented yet.
 
 ## How it works
 
